@@ -45,9 +45,9 @@ export default function Navbar() {
           className="group flex items-center gap-2.5 focus-visible:outline-2 focus-visible:outline-blue-600 rounded-full pr-2"
         >
           <img
-            src="/favicon.svg"
+            src="/images/avdient-icon.jpg"
             alt="AVDIENT mark"
-            className="h-8 w-8 rounded-xl shadow-sm transition-transform duration-300 group-hover:scale-105"
+            className="h-8 w-8 rounded-xl object-cover shadow-sm transition-transform duration-300 group-hover:scale-105"
           />
           <span className="font-display text-base sm:text-lg font-extrabold tracking-[0.14em] text-slate-950">
             AVDIENT

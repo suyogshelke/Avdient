@@ -27,3 +27,4 @@ export default function BrandBadge({ className = '' }) {
     </div>
   );
 }
+

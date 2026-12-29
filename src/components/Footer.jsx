@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand summary */}
           <div className="md:col-span-5 space-y-4">
             <Link to="/" className="inline-flex items-center gap-2.5">
-              <img src="/favicon.svg" alt="AVDIENT" className="h-8 w-8 rounded-xl" />
+              <img src="/images/avdient-icon.jpg" alt="AVDIENT" className="h-8 w-8 rounded-xl object-cover" />
               <span className="font-display text-lg font-extrabold tracking-[0.14em] text-slate-950">
                 AVDIENT
               </span>
