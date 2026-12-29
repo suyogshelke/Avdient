@@ -6,7 +6,7 @@ export const companyInfo = {
   tagline: 'Building beyond possibilities.',
   subtitle:
     'We engineer resilient software systems, intelligent AI platforms, and category-defining SaaS products for ambitious teams worldwide.',
-  email: 'hello@avdient.com',
+  email: 'avdientbusiness@gmail.com',
   responseSla: 'Within 24 business hours',
   headquarters: 'Global Remote · India & Distributed Edge',
   foundedYear: 2026,
