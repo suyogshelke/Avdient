@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { ArrowUpRight, Compass, Eye, ShieldCheck, Target } from 'lucide-react';
+import BrandBadge from '../components/BrandBadge';
 import GlassCard from '../components/GlassCard';
 import ContactCTA from '../sections/Contact';
 import { aboutData, companyInfo } from '../data/siteConfig';
@@ -11,7 +12,7 @@ export default function About() {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.35 }}
-      className="bg-white pt-28 sm:pt-36"
+      className="bg-white pt-24 sm:pt-28"
     >
       {/* Intro */}
       <section className="relative pb-14 overflow-hidden">
@@ -20,6 +21,7 @@ export default function About() {
           className="bg-architectural-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_20%,black_25%,transparent_100%)]"
         />
         <div className="relative mx-auto max-w-6xl px-6">
+          <BrandBadge className="mb-8 sm:mb-10" />
           <div className="max-w-3xl space-y-5">
             <span className="glass-pill inline-flex items-center gap-2 rounded-full px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">
               <Compass className="h-3.5 w-3.5" />

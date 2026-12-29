@@ -2,6 +2,7 @@ import { Suspense, lazy, useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { ArrowRight, ArrowUpRight, Sparkles } from 'lucide-react';
 import Button from '../components/Button';
+import BrandBadge from '../components/BrandBadge';
 import { companyInfo, heroMetrics } from '../data/siteConfig';
 
 const Hero3DScene = lazy(() => import('../components/Hero3DScene'));
@@ -39,7 +40,7 @@ export default function Hero() {
   return (
     <section
       ref={heroRef}
-      className="relative overflow-hidden bg-white pt-28 pb-16 sm:pt-36 sm:pb-24"
+      className="relative overflow-hidden bg-white pt-24 pb-16 sm:pt-28 sm:pb-24"
     >
       {/* Subtle architectural blueprint background */}
       <div
@@ -52,6 +53,9 @@ export default function Hero() {
       />
 
       <div className="relative mx-auto max-w-6xl px-6">
+        <div className="hero-reveal mb-8 sm:mb-10">
+          <BrandBadge />
+        </div>
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-8">
           {/* Left Typography Column */}
           <div className="lg:col-span-6 space-y-6">

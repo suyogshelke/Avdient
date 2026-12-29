@@ -12,6 +12,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import Button from '../components/Button';
+import BrandBadge from '../components/BrandBadge';
 import GlassCard from '../components/GlassCard';
 import {
   budgetOptions,
@@ -130,7 +131,7 @@ export default function Contact() {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.35 }}
-      className="bg-white pt-28 pb-24 sm:pt-36"
+      className="bg-white pt-24 pb-24 sm:pt-28"
     >
       <div
         aria-hidden="true"
@@ -138,6 +139,7 @@ export default function Contact() {
       />
 
       <div className="mx-auto max-w-6xl px-6">
+        <BrandBadge className="mb-8 sm:mb-10" />
         <div className="max-w-2xl space-y-4">
           <span className="glass-pill inline-flex items-center gap-2 rounded-full px-4 py-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-blue-700">
             <Mail className="h-3.5 w-3.5" />
