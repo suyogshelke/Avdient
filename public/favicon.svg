@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="avd-blue" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+    <linearGradient id="avd-ice" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#DBEAFE" stop-opacity="0.65" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#090D16" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#avd-ice)" stroke-opacity="0.22" stroke-width="1.5" />
+  <path d="M32 13L50 49H40.8L32 30.8L23.2 49H14L32 13Z" fill="url(#avd-ice)" />
+  <path d="M32 13L50 49H40.8L32 30.8V13Z" fill="url(#avd-blue)" fill-opacity="0.9" />
+  <path d="M24.8 41.5H39.2L36.2 47.5H27.8L24.8 41.5Z" fill="#38BDF8" />
+</svg>
+

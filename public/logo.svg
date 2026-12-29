@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none">
+  <defs>
+    <linearGradient id="logo-blue" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="11" fill="#090D16" />
+  <path d="M22 11L34 36H27.8L22 23.6L16.2 36H10L22 11Z" fill="#FFFFFF" />
+  <path d="M22 11L34 36H27.8L22 23.6V11Z" fill="url(#logo-blue)" />
+  <path d="M17.2 30.6H26.8L24.8 34.8H19.2L17.2 30.6Z" fill="#38BDF8" />
+  <text x="54" y="31" fill="#090D16" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="2.2">AVDIENT</text>
+</svg>
+

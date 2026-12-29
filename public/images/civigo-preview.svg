@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="cg-bg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EFF6FF" />
+    </linearGradient>
+    <linearGradient id="cg-route" x1="160" y1="320" x2="620" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="28" fill="url(#cg-bg)" />
+  <g stroke="#CBD5E1" stroke-opacity="0.45" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800M0 450H800" />
+    <path d="M120 0V520M240 0V520M360 0V520M480 0V520M600 0V520M720 0V520" />
+  </g>
+  <rect x="48" y="44" width="704" height="432" rx="22" fill="#FFFFFF" fill-opacity="0.86" stroke="#E2E8F0" stroke-width="1.5" />
+  <rect x="48" y="44" width="704" height="56" rx="22" fill="#F8FAFC" />
+  <circle cx="80" cy="72" r="6" fill="#2563EB" />
+  <rect x="98" y="65" width="112" height="14" rx="7" fill="#090D16" />
+  <rect x="560" y="60" width="164" height="24" rx="12" fill="#DBEAFE" />
+  <text x="642" y="76" text-anchor="middle" fill="#1D4ED8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">CIVIGO DISPATCH LIVE</text>
+  <rect x="76" y="124" width="420" height="320" rx="18" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2" />
+  <path d="M116 376C174 342 204 268 274 262C344 256 364 192 454 172" stroke="url(#cg-route)" stroke-width="4" stroke-linecap="round" />
+  <path d="M128 228C210 218 256 306 346 312C402 316 426 276 462 246" stroke="#94A3B8" stroke-dasharray="6 6" stroke-width="2" />
+  <circle cx="116" cy="376" r="10" fill="#FFFFFF" stroke="#38BDF8" stroke-width="4" />
+  <circle cx="274" cy="262" r="12" fill="#2563EB" />
+  <circle cx="274" cy="262" r="24" fill="#2563EB" fill-opacity="0.14" />
+  <circle cx="454" cy="172" r="10" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="4" />
+  <rect x="104" y="146" width="170" height="44" rx="12" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="120" y="165" fill="#64748B" font-family="Inter, sans-serif" font-size="10" font-weight="600">CORRIDOR NORTH-04</text>
+  <text x="120" y="181" fill="#090D16" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">ETA 3.4 min · Optimal</text>
+  <rect x="520" y="124" width="204" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+  <text x="540" y="152" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="600">ACTIVE CIVIC NODES</text>
+  <text x="540" y="188" fill="#090D16" font-family="Plus Jakarta Sans, sans-serif" font-size="30" font-weight="800">1,482</text>
+  <rect x="652" y="166" width="52" height="22" rx="11" fill="#DCFCE7" />
+  <text x="678" y="181" text-anchor="middle" fill="#15803D" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">+18%</text>
+  <rect x="520" y="236" width="204" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2" />
+  <text x="540" y="264" fill="#64748B" font-family="Inter, sans-serif" font-size="11" font-weight="600">SLA RESOLUTION</text>
+  <text x="540" y="300" fill="#2563EB" font-family="Plus Jakarta Sans, sans-serif" font-size="30" font-weight="800">99.4%</text>
+  <rect x="520" y="348" width="204" height="96" rx="16" fill="#090D16" />
+  <text x="540" y="378" fill="#94A3B8" font-family="Inter, sans-serif" font-size="11" font-weight="600">AI DISPATCH ROUTING</text>
+  <text x="540" y="410" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="700">42ms Edge Sync</text>
+</svg>
+

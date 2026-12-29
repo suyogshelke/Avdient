@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="np-bg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EFF6FF" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="28" fill="url(#np-bg)" />
+  <rect x="48" y="44" width="704" height="432" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+  <text x="80" y="88" fill="#090D16" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="800">NexaPulse AI Orchestrator</text>
+  <rect x="556" y="68" width="164" height="26" rx="13" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="638" y="85" text-anchor="middle" fill="#1D4ED8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">98.7% GROUNDED RAG</text>
+  <rect x="80" y="132" width="180" height="120" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+  <text x="100" y="164" fill="#2563EB" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">01 / INGESTION</text>
+  <text x="100" y="192" fill="#090D16" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Vector Index</text>
+  <text x="100" y="216" fill="#64748B" font-family="Inter, sans-serif" font-size="12">1.2M Document Chunks</text>
+  <path d="M260 192H310" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="4 4" />
+  <rect x="310" y="132" width="180" height="120" rx="16" fill="#090D16" />
+  <text x="330" y="164" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">02 / REASONING</text>
+  <text x="330" y="192" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Agent Router</text>
+  <text x="330" y="216" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Multi-Model Guardrails</text>
+  <path d="M490 192H540" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="4 4" />
+  <rect x="540" y="132" width="180" height="120" rx="16" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5" />
+  <text x="560" y="164" fill="#1D4ED8" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">03 / VERIFIED</text>
+  <text x="560" y="192" fill="#090D16" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="700">Cited Output</text>
+  <text x="560" y="216" fill="#475569" font-family="Inter, sans-serif" font-size="12">SOC2 Audit Trail</text>
+  <rect x="80" y="284" width="640" height="156" rx="18" fill="#F8FAFC" stroke="#E2E8F0" />
+  <rect x="108" y="314" width="440" height="16" rx="8" fill="#E2E8F0" />
+  <rect x="108" y="314" width="380" height="16" rx="8" fill="#2563EB" />
+  <text x="108" y="362" fill="#090D16" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">avg_latency: 310ms · p99_citation_accuracy: 98.7% · zero_pii_leak: true</text>
+  <rect x="108" y="384" width="186" height="32" rx="10" fill="#FFFFFF" stroke="#E2E8F0" />
+  <text x="124" y="404" fill="#1D4ED8" font-family="Inter, sans-serif" font-size="12" font-weight="600">Enterprise Policy Active</text>
+</svg>
+

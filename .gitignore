@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build & distribution
+dist/
+dist-ssr/
+*.local
+
+# Cloudflare Wrangler & Workers
+.wrangler/
+.dev.vars*
+worker-configuration.d.ts
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
