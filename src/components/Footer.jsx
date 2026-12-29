@@ -58,6 +58,11 @@ export default function Footer() {
                   Contact
                 </Link>
               </li>
+              <li>
+                <Link to="/track" className="hover:text-blue-700 transition-colors">
+                  Track Enquiry
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -114,9 +119,15 @@ export default function Footer() {
           <p>
             © {companyInfo.foundedYear} {companyInfo.name}. All rights reserved.
           </p>
-          <p className="font-mono">
-            React · Tailwind CSS · Motion · GSAP · Cloudflare Workers
-          </p>
+          <div className="flex flex-wrap items-center gap-4 font-mono">
+            <span>React · Tailwind CSS · Motion · GSAP · Cloudflare Pages</span>
+            <Link
+              to="/owner"
+              className="text-slate-400 hover:text-blue-700 transition-colors"
+            >
+              Owner Portal
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

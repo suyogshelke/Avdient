@@ -172,6 +172,11 @@ export default function Contact() {
                   <p className="text-sm sm:text-base leading-relaxed text-slate-600">
                     Thank you for reaching out to AVDIENT. Your brief has been recorded and our engineering leadership will respond {companyInfo.responseSla.toLowerCase()}.
                   </p>
+                  <p className="text-xs sm:text-sm leading-relaxed text-slate-500">
+                    {receipt.emailStatus === 'sent'
+                      ? `Confirmation has been emailed to you and our team at ${companyInfo.email}.`
+                      : 'Keep your reference code below to follow live status updates on our Track Enquiry page.'}
+                  </p>
                   <div className="rounded-2xl border border-blue-200/80 bg-blue-50/60 p-4">
                     <span className="font-mono text-xs uppercase tracking-wider text-blue-700">
                       Reference Code
@@ -180,13 +185,23 @@ export default function Contact() {
                       {receipt.referenceCode}
                     </div>
                   </div>
-                  <Button
-                    variant="glass"
-                    size="md"
-                    onClick={() => setReceipt(null)}
-                  >
-                    Submit Another Enquiry
-                  </Button>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <Button
+                      variant="primary"
+                      size="md"
+                      to={`/track?code=${encodeURIComponent(receipt.referenceCode)}`}
+                    >
+                      Track This Enquiry
+                      <ArrowUpRight className="h-4 w-4" />
+                    </Button>
+                    <Button
+                      variant="glass"
+                      size="md"
+                      onClick={() => setReceipt(null)}
+                    >
+                      Submit Another Enquiry
+                    </Button>
+                  </div>
                 </motion.div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5" noValidate>

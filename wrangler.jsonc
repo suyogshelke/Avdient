@@ -4,6 +4,10 @@
   "pages_build_output_dir": "./dist",
   "compatibility_date": "2026-11-17",
   "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "COMPANY_EMAIL": "avdientbusiness@gmail.com",
+    "SITE_URL": "https://avdient.pages.dev"
+  },
   "d1_databases": [
     {
       "binding": "DB",

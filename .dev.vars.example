@@ -1,0 +1,21 @@
+# Copy to `.dev.vars` for local Wrangler testing (`npm run dev:pages`).
+# NEVER commit `.dev.vars` or real secret values to Git.
+
+# Required for Owner Portal (/owner) login & signed session cookies
+OWNER_PASSWORD=replace-with-a-strong-password
+SESSION_SECRET=replace-with-a-32-byte-random-secret
+
+# Optional override (defaults to COMPANY_EMAIL / avdientbusiness@gmail.com)
+# OWNER_EMAIL=avdientbusiness@gmail.com
+
+# Free Email Option A: Google Apps Script Web App deployed under avdientbusiness@gmail.com
+# APPS_SCRIPT_WEBHOOK_URL=https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec
+# APPS_SCRIPT_SECRET=optional-matching-secret
+
+# Free Email Option B: Brevo Transactional API (300 free emails/day)
+# BREVO_API_KEY=xkeysib-your-brevo-api-key
+# EMAIL_FROM=avdientbusiness@gmail.com
+
+# Email Option C: Resend API (requires verified custom domain)
+# RESEND_API_KEY=re_your_resend_api_key
+# EMAIL_FROM=AVDIENT <hello@yourdomain.com>

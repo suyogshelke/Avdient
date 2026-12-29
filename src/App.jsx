@@ -11,6 +11,8 @@ const Services = lazy(() => import('./pages/Services'));
 const OurWork = lazy(() => import('./pages/OurWork'));
 const About = lazy(() => import('./pages/About'));
 const Contact = lazy(() => import('./pages/Contact'));
+const TrackEnquiry = lazy(() => import('./pages/TrackEnquiry'));
+const OwnerPortal = lazy(() => import('./pages/OwnerPortal'));
 
 function NotFoundPage() {
   return (
@@ -55,6 +57,8 @@ function AnimatedRoutes() {
           <Route path="/work" element={<OurWork />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/track" element={<TrackEnquiry />} />
+          <Route path="/owner" element={<OwnerPortal />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </AnimatePresence>

@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'Our Work', to: '/work' },
   { label: 'About Us', to: '/about' },
   { label: 'Contact', to: '/contact' },
+  { label: 'Track Enquiry', to: '/track' },
 ];
 
 export default function Navbar() {
@@ -63,7 +64,7 @@ export default function Navbar() {
               end={item.to === '/'}
               className={({ isActive }) =>
                 [
-                  'relative px-3.5 py-1.5 text-sm font-medium rounded-full transition-colors duration-200',
+                  'relative px-3 py-1.5 text-sm font-medium rounded-full transition-colors duration-200 whitespace-nowrap',
                   isActive ? 'text-blue-700' : 'text-slate-600 hover:text-slate-950',
                 ].join(' ')
               }
