@@ -23,8 +23,13 @@ export const companyInfo = {
     },
     {
       label: 'X / Twitter',
-      handle: '@avdient',
-      href: 'https://x.com',
+      handle: '@Avdient',
+      href: 'https://x.com/Avdient',
+    },
+    {
+      label: 'Instagram',
+      handle: '@avdient.tech',
+      href: 'https://www.instagram.com/avdient.tech?dmpr=MWZqMDVoaTk2b2RjZQ==',
     },
   ],
 };
