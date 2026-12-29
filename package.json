@@ -6,6 +6,7 @@
   "description": "AVDIENT — Software Development, AI Solutions & SaaS Products. Building beyond possibilities.",
   "scripts": {
     "dev": "vite",
+    "dev:pages": "npm run build && wrangler pages dev",
     "build": "vite build",
     "preview": "vite preview",
     "pretypecheck:worker": "wrangler types",
@@ -13,7 +14,7 @@
     "cf-typegen": "wrangler types",
     "db:migrate:local": "wrangler d1 migrations apply avdient-db --local",
     "test:worker": "vitest run",
-    "deploy": "vite build && wrangler deploy"
+    "deploy": "vite build && wrangler pages deploy"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

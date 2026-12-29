@@ -1,25 +1,9 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "avdient",
-  "main": "./worker/index.ts",
+  "pages_build_output_dir": "./dist",
   "compatibility_date": "2026-11-17",
   "compatibility_flags": ["nodejs_compat"],
-  "upload_source_maps": true,
-  "observability": {
-    "enabled": true,
-    "logs": {
-      "enabled": true,
-      "head_sampling_rate": 1
-    },
-    "traces": {
-      "enabled": true,
-      "head_sampling_rate": 0.01
-    }
-  },
-  "assets": {
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
-  },
   "d1_databases": [
     {
       "binding": "DB",
@@ -29,4 +13,3 @@
     }
   ]
 }
-

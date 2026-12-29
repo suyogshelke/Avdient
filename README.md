@@ -1,16 +1,16 @@
 # AVDIENT
 
 **Building beyond possibilities.**  
-Official website & full-stack Cloudflare Workers platform for **AVDIENT** — software development, AI integration, SaaS products, and intelligent business automation.
+Official website & full-stack Cloudflare Pages platform for **AVDIENT** — software development, AI integration, SaaS products, and intelligent business automation.
 
 ## Tech Stack
 
 - **Frontend:** React 19 + Vite + React Router
 - **Styling:** Tailwind CSS v4 (Pure Architectural White, Electric Blue & Ice-Glass surfaces)
 - **3D & Motion:** Three.js / React Three Fiber (`@react-three/fiber`, `@react-three/drei`) + Motion + GSAP (`ScrollTrigger`)
-- **Backend API:** Cloudflare Workers (`worker/index.ts`) with Zod validation & structured JSON logging
+- **Backend API:** Cloudflare Pages Functions (`functions/api/[[path]].ts` → `worker/index.ts`) with Zod validation & structured JSON logging
 - **Database:** Cloudflare D1 (SQLite) with migrations in `migrations/`
-- **Deployment:** GitHub + Cloudflare Workers (with Workers Static Assets SPA routing)
+- **Deployment:** GitHub + Cloudflare Pages (`avdient.pages.dev`)
 
 ## Pages
 
@@ -24,6 +24,8 @@ Official website & full-stack Cloudflare Workers platform for **AVDIENT** — so
 
 ```text
 avdient/
+├── functions/
+│   └── api/[[path]].ts   # Cloudflare Pages Functions catch-all API handler
 ├── migrations/
 │   └── 0001_init.sql
 ├── public/
@@ -39,7 +41,7 @@ avdient/
 │   ├── index.css
 │   └── main.jsx
 ├── worker/
-│   ├── index.ts          # Cloudflare Worker API (/api/health, /api/contact)
+│   ├── index.ts          # API router & D1 handlers (/api/health, /api/contact)
 │   └── index.test.ts     # Workers runtime Vitest suite
 ├── wrangler.jsonc
 └── vite.config.js
@@ -55,32 +57,27 @@ avdient/
    ```bash
    npm run db:migrate:local
    ```
-3. Start the full-stack Vite + Cloudflare Workers dev server:
+3. Preview the full-stack Cloudflare Pages site + Functions + D1 locally:
    ```bash
-   npm run dev
+   npm run dev:pages
    ```
+   Or run `npm run dev` alongside `npx wrangler pages dev ./dist` for Vite HMR proxying `/api/*`.
 
 ## Scripts
 
-- `npm run dev` — Start Vite + Cloudflare Workers dev environment
-- `npm run build` — Build Worker & Client production bundles into `dist/`
-- `npm run test:worker` — Run Workers runtime + D1 tests with Vitest
-- `npm run typecheck:worker` — Typecheck Worker TypeScript code
+- `npm run dev` — Start Vite frontend dev server
+- `npm run dev:pages` — Build client and run local Cloudflare Pages + Functions + D1 dev server
+- `npm run build` — Build static client bundle into `dist/`
+- `npm run test:worker` — Run API runtime + D1 tests with Vitest
+- `npm run typecheck:worker` — Typecheck Worker & Pages Functions TypeScript code
 - `npm run cf-typegen` — Regenerate `worker-configuration.d.ts` from `wrangler.jsonc`
 
-## Deploying to Cloudflare
+## Deploying to Cloudflare Pages (`avdient.pages.dev`)
 
-1. Create your production D1 database once:
-   ```bash
-   npx wrangler d1 create avdient-db
-   ```
-2. Replace `database_id` in `wrangler.jsonc` with the UUID printed by Wrangler.
-3. Apply migrations to the remote D1 database:
-   ```bash
-   npx wrangler d1 migrations apply avdient-db --remote
-   ```
-4. Build and deploy:
-   ```bash
-   npm run deploy
-   ```
-
+- **Option A — Cloudflare Dashboard (GitHub Auto-Deploy):**
+  - Go to **Workers & Pages → Create → Pages → Connect to Git**
+  - Select `suyogshelke/Avdient` (`main` branch), Build command `npm run build`, Build output directory `dist`
+- **Option B — Wrangler CLI:**
+  ```bash
+  npx wrangler pages deploy
+  ```

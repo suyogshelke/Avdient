@@ -12,6 +12,7 @@ export default defineConfig(async () => {
   return {
     plugins: [
       cloudflareTest({
+        main: './worker/index.ts',
         wrangler: { configPath: './wrangler.jsonc' },
         miniflare: {
           bindings: {
@@ -25,4 +26,3 @@ export default defineConfig(async () => {
     },
   };
 });
-
