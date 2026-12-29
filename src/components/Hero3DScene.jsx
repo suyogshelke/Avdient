@@ -264,34 +264,6 @@ export default function Hero3DScene() {
           </Canvas>
         </Suspense>
       </WebGLErrorBoundary>
-
-      {/* Floating Glass Telemetry Pills */}
-      <div className="glass-pill animate-float-slow pointer-events-none absolute left-2 top-8 sm:left-4 sm:top-10 rounded-2xl px-3.5 py-2.5">
-        <div className="flex items-center gap-2">
-          <span className="h-2 w-2 rounded-full bg-blue-600 shadow-[0_0_8px_#2563eb]" />
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-700">
-            WebGL Glass Core
-          </span>
-        </div>
-        <p className="mt-0.5 text-xs font-medium text-slate-500">
-          Interactive 3D · 60fps
-        </p>
-      </div>
-
-      <div
-        className="glass-pill animate-float-slow pointer-events-none absolute bottom-6 right-2 sm:bottom-10 sm:right-4 rounded-2xl px-3.5 py-2.5"
-        style={{ animationDelay: '1.8s' }}
-      >
-        <div className="flex items-center gap-2">
-          <span className="h-2 w-2 rounded-full bg-sky-500" />
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-700">
-            Edge Cloud · D1
-          </span>
-        </div>
-        <p className="mt-0.5 text-xs font-medium text-slate-500">
-          AI · SaaS · Automation
-        </p>
-      </div>
     </div>
   );
 }
