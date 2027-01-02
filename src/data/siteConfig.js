@@ -314,10 +314,10 @@ export const aboutData = {
 export const serviceOptions = servicesData.map((service) => service.title);
 
 export const budgetOptions = [
-  'Under $5,000 (MVP / Prototype)',
-  '$5,000 – $15,000 (Core Product)',
-  '$15,000 – $40,000 (Full SaaS / AI System)',
-  '$40,000+ (Enterprise Platform)',
+  '$70 – $100 (MVP / Prototype)',
+  '$100 – $150 (Core Product)',
+  '$160 – $200 (Full SaaS / AI System)',
+  '$250+ (Enterprise Platform)',
   'Let’s discuss scope first',
 ];
 

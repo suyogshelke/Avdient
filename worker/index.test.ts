@@ -54,7 +54,7 @@ describe('AVDIENT Pages API Worker', () => {
             email: 'ada@analytical.io',
             company: 'Analytical Systems',
             serviceInterest: 'AI Integration',
-            budgetRange: '$15,000 – $40,000 (Full SaaS / AI System)',
+            budgetRange: '$160 – $200 (Full SaaS / AI System)',
             timeline: 'Standard (1–2 months)',
             projectBrief:
               'Building an enterprise AI reasoning assistant with grounded citations and analytics.',
